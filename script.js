@@ -1,28 +1,13 @@
-let opcao
-let listar
-let sair
-let produtoslistados
-
-while(opcao !=3){
-
-    opcao = Number (prompt("1-Inserir produto | 2-listar produto | 3- sair"));
-
-if (opcao == 3){ 
-
-    
-    alert("Sistema encerrado");
-}else {
-
-    if(opcao==1){
-
-       produtoslistados =  prompt("Insira o produto q voce deseja inserir");
-
-    }else{
- listar=`${listar} ${produtoslistados}`;
-
-
-    }
-
-}
-
-}
+let soma =0;
+let quantidade =0;
+let entrada
+do {
+entrada =  Number(prompt("Escreva um numero:"));
+if(isNaN(entrada)) {
+    alert("Número invalido")
+} else if (entrada != 0) {
+    soma = soma + entrada;
+    quantidade += 1;
+}} while (entrada!== 0);
+let media = soma / quantidade;
+alert(`resultado dos numeros digitados: ${soma}; soma dos numeros: ${quantidade}; media dos numeros: ${media}`);
