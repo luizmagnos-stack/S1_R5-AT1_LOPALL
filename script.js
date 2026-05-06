@@ -6,4 +6,3 @@ mensagem = `${mensagem} ${i} ${numUm} = ${i * numUm}`;
 
 alert(mensagem);
 }
-
