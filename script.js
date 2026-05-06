@@ -1,30 +1,28 @@
-let opção = 0
-let produtos = []
+let opcao
+let listar
+let sair
+let produtoslistados
 
-while (op != 3) {
+while(opcao !=3){
 
-    op = prompt("1- Inserir\n2- Listar\n3- Sair")
+    opcao = Number (prompt("1-Inserir produto | 2-listar produto | 3- sair"));
 
-    if (op == 1) {
-        let p = prompt("Nome do produto:")
-        produtos.push(p)
-        alert("ok")
+if (opcao == 3){ 
+
+    
+    alert("Sistema encerrado");
+}else {
+
+    if(opcao==1){
+
+       produtoslistados =  prompt("Insira o produto q voce deseja inserir");
+
+    }else{
+ listar=`${listar} ${produtoslistados}`;
+
+
     }
 
-    if (op == 2) {
-        let txt = ""
-        for (let i = 0; i < produtos.length; i++) {
-            txt += produtos[i] + "\n"
-        }
+}
 
-        if (txt == "") {
-            alert("nada cadastrado")
-        } else {
-            alert(txt)
-        }
-    }
-
-    if (op == 3) {
-        alert("Sistema encerrado")
-    }
 }
